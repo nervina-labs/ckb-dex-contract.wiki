@@ -1,6 +1,6 @@
 ## CKB DEX Contract
 
-commit_id: fdf2a406109137f699279cd345a8001d39d3cec5
+commit_id: 0fc7102fd9fe7ca7297e3fa54c6e232ab98decab
 
 ```
 code_hash: 0x493510d54e815611a643af97b5ac93bfbb45ddc2aae0f2dceffaf3408b4fcfcd,
@@ -9,7 +9,7 @@ args:
 ```
 
 ```
-tx_hash: 0x9305b2af4567255bfa7df7c9e9ebb531b26ce8b6779ffe01d51416d8bc620613
+tx_hash: 0x70accc6114f425fc7cc0b25a8cfc435580b6dc6c529b26ecd36be6056b76661c
 index: 0x0
 dep_type: code
 ```
